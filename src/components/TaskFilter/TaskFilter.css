@@ -1,0 +1,71 @@
+.task-filter-container {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 2rem;
+    background: white;
+    padding: 1rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+    border: 1px solid #eee;
+}
+
+@media (prefers-color-scheme: dark) {
+    .task-filter-container {
+        background: #2c2c2c;
+        border-color: #444;
+    }
+}
+
+.search-input {
+    flex: 1;
+    padding: 0.8rem;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 1rem;
+    transition: border-color 0.2s;
+}
+
+@media (prefers-color-scheme: dark) {
+    .search-input {
+        background-color: #333;
+        color: white;
+        border-color: #555;
+    }
+}
+
+.search-input:focus {
+    outline: none;
+    border-color: #007bff;
+}
+
+.filter-select {
+    padding: 0.8rem;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 1rem;
+    min-width: 150px;
+    cursor: pointer;
+}
+
+@media (prefers-color-scheme: dark) {
+    .filter-select {
+        background-color: #333;
+        color: white;
+        border-color: #555;
+    }
+}
+
+.filter-select:focus {
+    outline: none;
+    border-color: #007bff;
+}
+
+@media (max-width: 600px) {
+    .task-filter-container {
+        flex-direction: column;
+    }
+
+    .filter-select {
+        width: 100%;
+    }
+}
